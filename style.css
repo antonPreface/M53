@@ -1,13 +1,13 @@
 /* 1. Main container styles */
 body{
-    background-color: #03b1fc;
+    background-color: #000 !important;
 }
 
 #main-container {
     display: flex;
     flex-direction: column;
     width: 100vw;
-    background-color: #03b1fc;
+    background-color: #000 !important;
     align-items: center;
     justify-content: center;
     font-family: 'Galano Grotesque', Arial, sans-serif;
@@ -41,18 +41,35 @@ body{
 
 /* 3. Intro card styles */
 #intro-card {
-    width: 100%;
-    border-radius: 16px;
-    box-sizing: border-box;
-    margin-bottom: 1.5rem;
-    font-family: 'Galano Grotesque', Arial, sans-serif;
-    text-align: center;
-    display:flex;
+    width: 20%;
+    aspect-ratio: 1 / 1;           /* Makes it perfectly round */
+    border-radius: 50%;            /* Circle */
+    display: flex;
     align-items: center;
     justify-content: center;
-    background-color: green;
-    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    cursor: pointer;
+
+    /* Gold gradient */
+    background: linear-gradient(135deg, #d4af37, #f7e98e);
+    color: #000;
+    font-family: 'Galano Grotesque', Arial, sans-serif;
+    font-weight: bold;
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
 }
+
+#intro-card:hover::after {
+    top: 100%;
+}
+
+#intro-card:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #ffe680, #fff6c3);
+}
+
 
 /* 4. Destination card styles */
 #destination-card {
@@ -124,10 +141,13 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 1px;
-    background-color: red;
-    color: #fff;
-    margin: 0;
+    background: linear-gradient(135deg, #d4af37, #f7e98e);
+    color: #000;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none; 
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
 #main-pic {
@@ -178,8 +198,16 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 1px;
-    background-color: blue;
-    color:#fff;
+    background: linear-gradient(135deg, #d4af37, #f7e98e);
+    color: #000;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none; 
+    cursor: pointer;
+    transition: 0.3s ease;
     margin:0
+}
+
+h1 {
+    color:#d4af37;
 }
